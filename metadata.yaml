@@ -1,0 +1,5 @@
+homepage: "https://mavendata.ai"
+documentation: "https://github.com/MavenData/maven-attribution-gtm-template/blob/main/README.md"
+versions:
+  - sha: 44488b9f1bca4d9fb2b1d2e27958acfc616466d9
+    changeNotes: "1.0.0: Initial consent-gated Maven Attribution template."
