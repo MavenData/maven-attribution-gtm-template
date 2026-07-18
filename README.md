@@ -35,7 +35,7 @@ node --test test/template-contract.test.mjs
 
 ## Gallery submission
 
-See [GALLERY_SUBMISSION.md](GALLERY_SUBMISSION.md). The release owner must replace the initial `metadata.yaml` SHA with the reviewed commit that contains `template.tpl`, merge to `main`, validate the template in GTM Preview and Tag Assistant, and submit the repository URL in the Community Template Gallery.
+See [GALLERY_SUBMISSION.md](GALLERY_SUBMISSION.md). If `template.tpl` changes during review, the release owner must add a new `metadata.yaml` version entry pointing to that reviewed commit. Merge to `main`, validate the template in GTM Preview and Tag Assistant, and submit the repository URL in the Community Template Gallery.
 
 ## Support
 
